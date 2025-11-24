@@ -72,13 +72,12 @@ practical_application_II_starter/
 ├── prompt_II.ipynb           # Main Jupyter notebook with complete analysis
 ├── README.md                 # This file - project summary
 │
-├── data/
-│   └── vehicles.csv         # Used car dataset (426K records)
-│
 └── images/
     ├── kurt.jpeg            # Header image
     └── crisp.png            # CRISP-DM framework diagram
 ```
+
+**Note**: The dataset (`vehicles.csv`) is not included in this repository due to file size limitations (>100MB). All analysis results, visualizations, and outputs are embedded in the Jupyter notebook for viewing.
 
 ---
 
